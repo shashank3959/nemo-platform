@@ -169,6 +169,7 @@ enabled-plugins = [
   "nemo-guardrails-plugin",
   "nemo-auditor-plugin",
   "nemo-switchyard",
+  "nemo-inference-telemetry",
   "nemo-agents-plugin",
 ]
 
@@ -363,6 +364,7 @@ nemo-guardrails-plugin = { workspace = true }
 nemo-auditor-plugin = { workspace = true }
 nemo-safe-synthesizer-plugin = { workspace = true }
 nemo-switchyard = { workspace = true }
+nemo-inference-telemetry = { workspace = true }
 nemo-agents-plugin = { workspace = true }
 nemo-agents-example-calculator = { workspace = true }
 
@@ -411,6 +413,7 @@ members = [
   "plugins/nemo-auditor",
   "plugins/nemo-safe-synthesizer",
   "plugins/nemo-switchyard",
+  "plugins/nemo-inference-telemetry",
   "plugins/nemo-agents",
   "plugins/nemo-agents/examples/calculator-agent",
 ]
